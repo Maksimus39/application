@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXCopyFilesBuildPhase section */
-		85B6F8B92E392D8E0011D52B /* CopyFiles */ = {
+		85B6F8F22E3932190011D52B /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = /usr/share/man/man1/;
@@ -19,11 +19,11 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		85B6F8BB2E392D8E0011D52B /* oneClass */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = oneClass; sourceTree = BUILT_PRODUCTS_DIR; };
+		85B6F8F42E3932190011D52B /* oneClass */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = oneClass; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		85B6F8BD2E392D8E0011D52B /* oneClass */ = {
+		85B6F8F62E3932190011D52B /* oneClass */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = oneClass;
 			sourceTree = "<group>";
@@ -31,7 +31,7 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		85B6F8B82E392D8E0011D52B /* Frameworks */ = {
+		85B6F8F12E3932190011D52B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -41,18 +41,18 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		85B6F8B22E392D8E0011D52B = {
+		85B6F8EB2E3932190011D52B = {
 			isa = PBXGroup;
 			children = (
-				85B6F8BD2E392D8E0011D52B /* oneClass */,
-				85B6F8BC2E392D8E0011D52B /* Products */,
+				85B6F8F62E3932190011D52B /* oneClass */,
+				85B6F8F52E3932190011D52B /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		85B6F8BC2E392D8E0011D52B /* Products */ = {
+		85B6F8F52E3932190011D52B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				85B6F8BB2E392D8E0011D52B /* oneClass */,
+				85B6F8F42E3932190011D52B /* oneClass */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -60,64 +60,64 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		85B6F8BA2E392D8E0011D52B /* oneClass */ = {
+		85B6F8F32E3932190011D52B /* oneClass */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 85B6F8C22E392D8E0011D52B /* Build configuration list for PBXNativeTarget "oneClass" */;
+			buildConfigurationList = 85B6F8FB2E3932190011D52B /* Build configuration list for PBXNativeTarget "oneClass" */;
 			buildPhases = (
-				85B6F8B72E392D8E0011D52B /* Sources */,
-				85B6F8B82E392D8E0011D52B /* Frameworks */,
-				85B6F8B92E392D8E0011D52B /* CopyFiles */,
+				85B6F8F02E3932190011D52B /* Sources */,
+				85B6F8F12E3932190011D52B /* Frameworks */,
+				85B6F8F22E3932190011D52B /* CopyFiles */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				85B6F8BD2E392D8E0011D52B /* oneClass */,
+				85B6F8F62E3932190011D52B /* oneClass */,
 			);
 			name = oneClass;
 			packageProductDependencies = (
 			);
 			productName = oneClass;
-			productReference = 85B6F8BB2E392D8E0011D52B /* oneClass */;
+			productReference = 85B6F8F42E3932190011D52B /* oneClass */;
 			productType = "com.apple.product-type.tool";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		85B6F8B32E392D8E0011D52B /* Project object */ = {
+		85B6F8EC2E3932190011D52B /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1640;
 				LastUpgradeCheck = 1640;
 				TargetAttributes = {
-					85B6F8BA2E392D8E0011D52B = {
+					85B6F8F32E3932190011D52B = {
 						CreatedOnToolsVersion = 16.4;
 					};
 				};
 			};
-			buildConfigurationList = 85B6F8B62E392D8E0011D52B /* Build configuration list for PBXProject "oneClass" */;
+			buildConfigurationList = 85B6F8EF2E3932190011D52B /* Build configuration list for PBXProject "oneClass" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 85B6F8B22E392D8E0011D52B;
+			mainGroup = 85B6F8EB2E3932190011D52B;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 85B6F8BC2E392D8E0011D52B /* Products */;
+			productRefGroup = 85B6F8F52E3932190011D52B /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				85B6F8BA2E392D8E0011D52B /* oneClass */,
+				85B6F8F32E3932190011D52B /* oneClass */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXSourcesBuildPhase section */
-		85B6F8B72E392D8E0011D52B /* Sources */ = {
+		85B6F8F02E3932190011D52B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -127,7 +127,7 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		85B6F8C02E392D8E0011D52B /* Debug */ = {
+		85B6F8F92E3932190011D52B /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -190,7 +190,7 @@
 			};
 			name = Debug;
 		};
-		85B6F8C12E392D8E0011D52B /* Release */ = {
+		85B6F8FA2E3932190011D52B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -245,7 +245,7 @@
 			};
 			name = Release;
 		};
-		85B6F8C32E392D8E0011D52B /* Debug */ = {
+		85B6F8FC2E3932190011D52B /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -254,7 +254,7 @@
 			};
 			name = Debug;
 		};
-		85B6F8C42E392D8E0011D52B /* Release */ = {
+		85B6F8FD2E3932190011D52B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -266,25 +266,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		85B6F8B62E392D8E0011D52B /* Build configuration list for PBXProject "oneClass" */ = {
+		85B6F8EF2E3932190011D52B /* Build configuration list for PBXProject "oneClass" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				85B6F8C02E392D8E0011D52B /* Debug */,
-				85B6F8C12E392D8E0011D52B /* Release */,
+				85B6F8F92E3932190011D52B /* Debug */,
+				85B6F8FA2E3932190011D52B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		85B6F8C22E392D8E0011D52B /* Build configuration list for PBXNativeTarget "oneClass" */ = {
+		85B6F8FB2E3932190011D52B /* Build configuration list for PBXNativeTarget "oneClass" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				85B6F8C32E392D8E0011D52B /* Debug */,
-				85B6F8C42E392D8E0011D52B /* Release */,
+				85B6F8FC2E3932190011D52B /* Debug */,
+				85B6F8FD2E3932190011D52B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 85B6F8B32E392D8E0011D52B /* Project object */;
+	rootObject = 85B6F8EC2E3932190011D52B /* Project object */;
 }
