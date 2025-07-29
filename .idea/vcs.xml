@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/HelloWorld" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/codeWars" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/code_wars_Maksim_Minakow" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/counter" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/fullStack" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/learnGo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/learnHtmlCssJsTs" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/nextjs-example" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/portfolio-start-project-vite" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/react-cabzda" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/react-cabzda/react-cabzda" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/routing" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/samuray-way" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/start-new-project" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/tasks" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/todolist" vcs="Git" />
+  </component>
+</project>
